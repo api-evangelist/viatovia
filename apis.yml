@@ -1,0 +1,30 @@
+aid: viatovia
+name: ViaToVia
+description: 'ViaToVia is a company surfaced via the API Evangelist harvest backlog (source: new-submission)
+  and added to the network as a stub for full-pipeline profiling.'
+url: https://artifacts.apis.io/viatovia/apis.yml
+x-type: company
+x-source: harvest:new-submission
+x-tier: stub
+x-tier-reason: harvest
+specificationVersion: '0.20'
+created: '2026-12-04'
+modified: '2026-12-04'
+tags:
+- Company
+apis: []
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
+- FN: APIs.json
+  email: info@apis.io
+common:
+- type: Website
+  url: https://viatovia.com
+- type: Documentation
+  url: https://viatovia.com/developers
+x-submission-notes: 'ViaToVia publishes two APIs for ground transportation. Booking API (OpenAPI 3.1:
+  https://api.viatovia.com/v1/openapi.json): search and book airport transfers, taxis and chauffeur cars.
+  Fleet API (OpenAPI 3.1: https://api.viatovia.com/fleet/v1/openapi.json, contract for supplier servers:
+  https://api.'
+x-submission-probe: 'docs 200; nx 404; root 200; '
