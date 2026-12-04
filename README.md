@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ViaToVia is a global online marketplace that connects travelers with professional local transfer providers. It offers a reliable airport taxi, shuttle, and private transfer service, allowing users to compare and book suitable vehicles online. ViaToVia operates worldwide, providing transparent pricing, 24/7 customer support, and a seamless booking experience through its web platform.
+ViaToVia operates a global online marketplace that connects travelers with professional local transfer providers. It offers airport pickups, airport transfers, chauffeur, limo, shuttle, and custom city rides through a single API integration for travel agencies, OTAs, hotels, airlines, cruise companies, DMCs, and other travel technology platforms. The service includes 24/7 support, transparent pricing, and worldwide coverage across 149 countries and 897 airports.
 
-**Areas:** Company · Transportation · Marketplace · Travel · Booking
+**Areas:** Airport Transfers · Ground Transportation · API · Shuttle · Chauffeur · Limo · Travel Technology
 
 ## ViaToVia on APIs.io
 
@@ -88,17 +88,14 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ViaToVia Agentic Access](https://apis.io/agentic-access/viatovia/viatovia-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
-- [AssignDriverRequest](https://apis.io/schemas/viatovia/viatovia-assign-driver-request/)
 - [BookingResource](https://apis.io/schemas/viatovia/viatovia-booking-resource/)
 - [CancellationReasonsResource](https://apis.io/schemas/viatovia/viatovia-cancellation-reasons-resource/)
 - [CreateBookingRequest](https://apis.io/schemas/viatovia/viatovia-create-booking-request/)
 - [CreateBookingResource](https://apis.io/schemas/viatovia/viatovia-create-booking-resource/)
-- [FleetBookingResource](https://apis.io/schemas/viatovia/viatovia-fleet-booking-resource/)
-- [FleetCancelBookingRequest](https://apis.io/schemas/viatovia/viatovia-fleet-cancel-booking-request/)
 - [SearchRequest](https://apis.io/schemas/viatovia/viatovia-search-request/)
 - [SearchResource](https://apis.io/schemas/viatovia/viatovia-search-resource/)
 
@@ -136,18 +133,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 52.6** — developing · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 52.1** — developing · rubric 0.30.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 73.5 |
 | Contract governance | 79.1 |
-| Operational transparency | 14.3 |
-| Developer ergonomics | 47.6 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 54.0 |
 | Access clarity | 27.7 |
 
-**Agent readiness 35.2** — agent-ready
+**Agent readiness 38.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,7 +158,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | OpenAPI Examples | verified |
 | Rate Limit Signal | verified |
 | Event Surface Described | — |
-| Agent Skills | — |
+| Agent Skills | unknown |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
