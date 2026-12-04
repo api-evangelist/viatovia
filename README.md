@@ -64,5 +64,132 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ViaToVia is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
-- https://viatovia.com
+ViaToVia is a global online marketplace that connects travelers with professional local transfer providers. It offers a reliable airport taxi, shuttle, and private transfer service, allowing users to compare and book suitable vehicles online. ViaToVia operates worldwide, providing transparent pricing, 24/7 customer support, and a seamless booking experience through its web platform.
+
+**Areas:** Company · Transportation · Marketplace · Travel · Booking
+
+## ViaToVia on APIs.io
+
+Everything profiled for ViaToVia is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/viatovia/](https://apis.io/providers/viatovia/)** — or go straight to one of the APIs or properties below.
+
+### APIs (3)
+
+- [ViaToVia Booking API](https://apis.io/apis/viatovia/viatovia-booking-api-api/) — Search, book and cancel airport transfers.
+- [ViaToVia Bookings API](https://apis.io/apis/viatovia/viatovia-bookings-api/) — Read, staff and cancel the bookings ViaToVia dispatched to your fleet.
+- [ViaToVia Reference data API](https://apis.io/apis/viatovia/viatovia-reference-data-api/) — The values your Fleet Webhook Endpoint has to answer with.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [ViaToVia Agentic Access](https://apis.io/agentic-access/viatovia/viatovia-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [AssignDriverRequest](https://apis.io/schemas/viatovia/viatovia-assign-driver-request/)
+- [BookingResource](https://apis.io/schemas/viatovia/viatovia-booking-resource/)
+- [CancellationReasonsResource](https://apis.io/schemas/viatovia/viatovia-cancellation-reasons-resource/)
+- [CreateBookingRequest](https://apis.io/schemas/viatovia/viatovia-create-booking-request/)
+- [CreateBookingResource](https://apis.io/schemas/viatovia/viatovia-create-booking-resource/)
+- [FleetBookingResource](https://apis.io/schemas/viatovia/viatovia-fleet-booking-resource/)
+- [FleetCancelBookingRequest](https://apis.io/schemas/viatovia/viatovia-fleet-cancel-booking-request/)
+- [SearchRequest](https://apis.io/schemas/viatovia/viatovia-search-request/)
+- [SearchResource](https://apis.io/schemas/viatovia/viatovia-search-resource/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Viatovia Context](https://apis.io/jsonld/viatovia/viatovia-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [ViaToVia API Rules](https://apis.io/rules/viatovia/viatovia-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [ViaToVia Authentication](https://apis.io/security/viatovia/viatovia-authentication/)
+- [ViaToVia Domain Security](https://apis.io/security/viatovia/viatovia-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://viatovia.com)
+- [Documentation](https://viatovia.com/developers)
+- [Getting started](https://viatovia.com/developers/fleet-getting-started)
+- [API reference](https://viatovia.com/developers/changelog)
+- [Support](https://viatovia.com/help-center)
+- [Blog](https://viatovia.com/blog)
+- [Terms of service](https://viatovia.com/terms-and-conditions)
+- [Privacy policy](https://viatovia.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 52.6** — developing · rubric 0.30.0 · scored 2026-12-04
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 73.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 14.3 |
+| Developer ergonomics | 47.6 |
+| Access clarity | 27.7 |
+
+**Agent readiness 35.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/viatovia/](https://apis.io/providers/viatovia/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for ViaToVia: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/viatovia/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
